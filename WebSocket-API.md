@@ -240,6 +240,8 @@ Request spectrum data from a receiver by id.
 
 Once subscribed to a spectrum channel you will continue to receive spectrum data from the server in the form of binary encoded websocket messages until you unsubscribe.
 
+For more information see [Binary Messages#Spectrum](https://github.com/nricciar/sparksdr-websocket-demo/wiki/Binary-Messages#spectrum)
+
 #### Notes
 
 1) This command as well as `subscribeToSpectrum` use `RxID` while other commands currently just use a generic `ID`.  Perhaps other commands should be using `RxID`/`RadioID` as well?
@@ -262,6 +264,8 @@ Request audio from a receiver by id.
 #### Example Response
 
 Once subscribed to an audio channel you will continue to receive chunked audio data from the server in the form of binary encoded websocket messages until you unsubscribe.
+
+For more information see [Binary Messages#Audio](https://github.com/nricciar/sparksdr-websocket-demo/wiki/Binary-Messages#audio)
 
 #### Notes
 
