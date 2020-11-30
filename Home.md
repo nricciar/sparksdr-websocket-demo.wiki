@@ -1,1 +1,1 @@
-Welcome to the sparksdr-websocket-demo wiki!
+This demo uses an experimental websocket interface provided by [SparkSDR](http://www.ihopper.org/radio/).  There is some initial documentation for the [websocket api](https://github.com/nricciar/sparksdr-websocket-demo/wiki/WebSocket-API) as well as the format of the spectrum/audio [binary data](https://github.com/nricciar/sparksdr-websocket-demo/wiki/Binary-Messages).
