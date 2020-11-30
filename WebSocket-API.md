@@ -153,6 +153,7 @@ Sets the frequency of a receiver by id.
 #### Notes
 
 1) cmd casing is different from other commands
+2) `Frequency` is returned as a float this may also be due to the underlying type? returning this as an int would probably be preferred as currently it might as well be one.
 
 ## setMode
 
