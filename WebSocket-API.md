@@ -30,6 +30,8 @@ All commands are sent as json encoded strings.  The primary key `cmd` represents
 | Receivers.ID | Receiver `ID` |
 | Receivers.Mode | Mode of the receiver e.g. USB|LSB|NFM |
 | Receivers.Frequency | Tuned frequency of the receiver |
+| Receivers.FilterLow | Receiver filter low value |
+| Receivers.FilterHigh | Receiver filter high value | 
 
 ```
 {"cmd":"getReceiversResponse","Receivers":[{"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141000.0,"FilterLow":-3000.0,"FilterHigh":-150.0},...]}
@@ -145,6 +147,8 @@ Sets the frequency of a receiver by id.
 | ID | Receiver `ID` |
 | Frequency | New frequency of the receiver |
 | Mode | New mode of the receiver |
+| FilterLow | Receiver filter low value |
+| FilterHigh | Receiver filter high value | 
 
 ```
 {"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141001.0,"FilterLow":-3000.0,"FilterHigh":-150.0}
