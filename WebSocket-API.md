@@ -147,7 +147,7 @@ Sets the frequency of a receiver by id.
 | Mode | New mode of the receiver |
 
 ```
-{"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141001.0}
+{"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141001.0,"FilterLow":-3000.0,"FilterHigh":-150.0}
 ```
 
 #### Notes
