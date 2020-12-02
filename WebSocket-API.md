@@ -32,7 +32,7 @@ All commands are sent as json encoded strings.  The primary key `cmd` represents
 | Receivers.Frequency | Tuned frequency of the receiver |
 
 ```
-{"cmd":"getReceiversResponse","Receivers":[{"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141000.0},...]}
+{"cmd":"getReceiversResponse","Receivers":[{"cmd":"ReceiverResponse","ID":0,"Mode":"LSB","Frequency":7141000.0,"FilterLow":-3000.0,"FilterHigh":-150.0},...]}
 ```
 
 #### Notes
